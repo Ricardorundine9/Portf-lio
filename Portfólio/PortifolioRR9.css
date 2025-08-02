@@ -1,0 +1,273 @@
+ body {
+     background-color: #58a0c4;
+     font-family: Georgia, 'Times New Roman', Times, serif;
+     font-size: 18px;
+     font-weight: 100px;
+     color: rgb(245, 245, 240);
+     margin: 10px;
+     line-height: 1.6;
+
+
+ }
+
+ section {
+     background-color: rgb(133, 132, 128);
+     border-radius: 10px;
+     margin: 10px;
+     padding: 20px;
+ }
+
+ h2 {
+     color: black;
+ }
+
+ img {
+
+     border-radius: 10px;
+     margin-bottom: 10px;
+     width: 400px;
+     display: inline-block;
+     height: auto;
+
+
+ }
+
+ h1 {
+     text-align: center;
+     justify-content: center;
+     gap: 1%;
+     font-size: 35px;
+     font-weight: 100px;
+     font-style: oblique;
+
+ }
+
+ figcaption {
+     text-align: center;
+     justify-content: center;
+     gap: 1%;
+ }
+
+ /*@media é uma regra do css para responsividade, aplicando os estilos a determinadas situações, como por exemplo quando as telas são pequenas demais ou grandes demais*/
+ @media(max-width:768px) {
+
+     /*Escondendo a barra de navegação antiga*/
+     #barraNavegação {
+         display: none;
+
+     }
+
+     /*Oculta a caixinha do checkbox*/
+     #menu-check {
+         display: none;
+     }
+
+     .menuicone {
+         display: block;
+         background-color: #333;
+         color: white;
+         padding: 10px;
+         cursor: pointer;
+
+     }
+
+     .mobile-menu {
+         display: none;
+         flex-direction: column;
+         background-color: #333;
+         border-radius: 20px;
+     }
+
+     .mobile-menu a {
+         color: white;
+         padding: 10px;
+         text-decoration: none;
+         border-radius: 20px;
+
+
+     }
+
+     /*Ativando o menu como checkbox "marcado"*/
+     #menu-check:checked+.menuicone+.mobile-menu {
+         display: flex;
+         /*Exibe os itens do menu em linha, permitindo que fiquem lado a lado*/
+     }
+
+     .mobile-menu a:hover {
+         background-color: #686868;
+
+     }
+
+     /*Fixando o menu no topo da tela*/
+     .menuicone {
+         position: sticky;
+         top: 0px;
+
+     }
+
+     .mobile-menu {
+         position: sticky;
+         top: 42px;
+         /*Distância entre o topo da tela e o menu*/
+         display: block;
+         background: #f8f9fa;
+         padding: 10px;
+         flex-direction: column;
+         
+     }
+
+      .ladoalado img {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    }
+
+     .card {
+        width: 30%;
+    }
+
+ 
+
+ .menu {
+     display: inline-block;
+     /*Exibe os itens do menu em linha, permitindo que fiquem lado a lado*/
+
+
+ }
+
+ #barraNavegação {
+     margin-top: 0%;
+     /*Retira a distância entre a barra de navegação e o topo da página*/
+     /*Tornar fixa nossa barra de navegação*/
+     position: sticky;
+     /*Fixar a barra no topo da janela*/
+     top: 0px;
+     /*Definindo a cor de fundo da barra de navegação*/
+     background-color: #333;
+     height: 60%;
+     /* width: 90%;*/
+     text-align: center;
+     border-radius: 20px;
+     list-style: none;
+     padding: 10px 0;
+     color: #58a0c4;
+
+
+ }
+
+
+ .menu a {
+
+     margin-top: 5px;
+     color: rgb(62, 197, 207);
+     padding: 10px 10px;
+     /*Retirar sublinado do link*/
+     text-decoration: none;
+     width: auto;
+     display: inline-block;
+     text-align: center;
+     /*Centraliza o texto dentro do link*/
+     margin: 5px 5px;
+     border-radius: 20px;
+
+ }
+
+
+ /*Faz o nosso menu e todos os seus itens ficarem invisíveis*/
+ .menuicone,
+ .mobile-menu,
+ #menu-check {
+     display: none;
+ }
+
+ /*O comando abaixo não está sendo usado*/
+ .desktop-menu {
+     display: block;
+ }
+
+ p {
+     /*Modificação espaçamento entre as linhas TAG p*/
+     line-height: 1.6;
+ }
+
+ .primeiraimagem {
+     display: flex;
+     justify-content: center;
+     gap: 1%;
+     flex-direction: row;
+ }
+
+ footer {
+     color: #000;
+     background-color: #333;
+     border-radius: 20px;
+     text-align: center;
+     margin: 10px;
+     padding: 10px;
+     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+     font-size: 20px;
+ }
+
+ .menu a:hover {
+     background-color: rgb(138, 115, 213);
+     color: rgb(238, 153, 153);
+     border-radius: 8px;
+     transition: 0.3s;
+
+ }
+
+ .ladoalado {
+     display: flex;
+     justify-content: center;
+     gap: 1%;
+     flex-direction: row;
+ }
+
+ .card {
+
+     background-color: #58a0c4;
+     /*Distância entre a borda do card e demais elementos externos*/
+     padding: 10px;
+     /*Distância entre conteúdo do card e a borda do card*/
+     margin: 5px;
+     /*Arredondamento das bordas do card*/
+     border-radius: 10px;
+     text-align: center;
+     box-shadow: 0 0px 0px rgba(0, 0, 0, 0.1);
+     display: inline-block;
+     /*Exibe os itens do menu em linha, permitindo que fiquem lado a lado*/
+     object-fit: cover;
+     margin-bottom: 20px;
+
+
+ }
+
+ #InformacoesdeContato {
+     background-color: rgb(28, 89, 94);
+
+ }
+
+ .card:hover {
+     /*Ao passar o mouse em cima do card, a cor de fundo fica mais clara*/
+     background-color: #15302c;
+     color: rgb(238, 153, 153);
+     border-radius: 8px;
+     transition: 0.3s;
+     cursor: pointer;
+ }
+
+
+ 
+
+ ul {
+     padding-left: 20px;
+ }
+
+ ul li {
+     margin-bottom: 10px;
+ }
+
+ h4{
+
+    color: #346a85;
+ }
